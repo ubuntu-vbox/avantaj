@@ -6,24 +6,78 @@
     <meta name="description" content="Avantaj Service Insurance">
     <title>Avantaj Service Insurance</title>
 	<link rel="icon" type="image/x-icon" href="/img/favicon.png">
+	<style>
+	* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+	align: center;
+}
+
+body {
+    font-family: Verdana;
+	text-align: center;
+	color: navy;
+}
+
+.content {
+    padding: 20px;
+    min-height: 100vh; /* Ensures full height for the content area */
+}
+
+.floating-div {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+    padding: 15px;
+    text-align: center;
+    border-top: 2px solid #777;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+	a {
+		color: white;
+		text-decoration: none;
+	}
+}
+
+section {
+	border: 1px solid lightblue;
+	background-color: lightcyan; 
+    border-radius: 15px;
+	padding: 10px;
+	margin: 10px;
+	display: inline-block;
+}
+
+h1 {
+	padding: 20px;
+}
+
+p {
+	padding: 20px;
+}
+	</style>
 </head>
 <body>
 
     <header>
         <nav>
+			<!--
             <ul>
                 <li><a href="#">Home</a></li>
                 <li><a href="#">About</a></li>
                 <li><a href="#">Services</a></li>
                 <li><a href="#">Contact</a></li>
             </ul>
+			-->
         </nav>
     </header>
 
     <main>
         <section>
             <h1>Avantaj Service Insurance</h1>
-            <p>Autorizat R.A.R.</p>
+            <h3>Autorizat R.A.R.</h3>
 			<img src="img/IMG-20260310-WA0004.jpg" style="width:100%"/>
         </section>
         <section>
@@ -54,11 +108,17 @@
 			Lucram transparent, corect si orientat spre client.</p>
 			<img src="img/IMG-20260310-WA0001.jpg" style="width:100%"/>
         </section>
+		<div class="floating-div">
+			<a href="tel:0720200111"><h3>Apasa aici pentru a ne suna: 0720.200.111</h3></a>
+		</div>
     </main>
 
     <footer>
         <p>&copy; 2026 Avantaj Service Insurance. Toate drepturile rezervate.</p>
+		<br/>
+		<br/>
+		<br/>
     </footer>
-
+	
 </body>
 </html>
