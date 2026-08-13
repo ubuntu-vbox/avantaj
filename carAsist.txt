@@ -1,0 +1,14 @@
+
+
+ APP:	https://play.google.com/store/apps/details?id=ro.carasist.autoasist&hl=en
+ 
+ WEB:	https://carasist.ro/
+ 
+ 
+ 
+----------------------------------------------------------
+
+ APP:	https://play.google.com/store/apps/details?id=com.amiabila
+ 
+ WEB:	https://amiabila.com/
+		https://www.baar.ro/
